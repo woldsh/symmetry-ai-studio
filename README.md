@@ -15,6 +15,6 @@ View your app in AI Studio: https://ai.studio/apps/drive/1iXUp_Qz2Q0EkhKvxWNg18j
 
 1. Install dependencies:
    `npm install`
-2. Set the `VITE_API_KEY` in [.env.local](.env.local) to your Gemini API key
+2. Set the `VITE_REPLICATE_API_TOKEN` in [.env.local](.env.local) to your Replicate API token
 3. Run the app:
    `npm run dev`
